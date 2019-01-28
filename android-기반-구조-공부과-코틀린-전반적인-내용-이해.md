@@ -46,9 +46,11 @@ java와 100% 호환성을 보여줌
 
 다음과 같이 함수를 선언한다
 
-```fun sum(a:Int, b: Int):Int{
+```
+fun sum(a:Int, b: Int):Int{
     return a+b;
-}```
+}
+```
 
 
 다음과 같은 방법도 가능하다
