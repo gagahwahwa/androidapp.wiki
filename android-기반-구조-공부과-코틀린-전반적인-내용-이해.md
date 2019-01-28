@@ -24,8 +24,8 @@ java와 100% 호환성을 보여줌
 ###package 선언
 소스파일 상단에 선언하면 된다.
 
-`package hello.demo
-import java.util.*`
+`package hello.demo`
+`import java.util.*`
 
 
 ### 함수 선언
