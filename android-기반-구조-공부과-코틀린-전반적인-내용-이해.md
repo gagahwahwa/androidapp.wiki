@@ -57,13 +57,16 @@ fun sum(a:Int, b: Int):Int{
 
 `fun sum(a:Int, b:Int) = a+b`
 
+
+
 이 방법 일때는 아래와 같이 main 문을 선언한다.
 
-`fun main(){
 
+```
+fun main(){
      println("sum result is ${sum(19,23)}")
-
-}`
+}
+```
 
 
 
@@ -83,7 +86,7 @@ read-only이며, 지역 변수인 경우는 **val**이라는 keyword를 이용�
 
 다음과 같이 변수를 선언한다.
 
-`
+```
 val a : Int = 1
 
 val b = 2 // Int 타입으로 유추한다
@@ -91,28 +94,30 @@ val b = 2 // Int 타입으로 유추한다
 val c : Int // 초기화 값이 정해지지 않으면 type을 선언해야한다.
 
 c = 3 // 지연할당 이라고 한다....
-`
+```
 
 
 **var**은 재할당이 가능한 keyword이다
 
-`
+```
 var x = 5 // Int 타입으로 유추된다.
 
 x+1=x
-`
+```
 
 
 
 상위 레벨의 변수는 다음과 같이 선언한다
 
-`var x = 0
+```
+var x = 0
 
 fun testfun(){
 
    x += 1
 
-}`
+}
+```
 
 
 
@@ -120,14 +125,14 @@ fun testfun(){
 ### Comments
 
 주석에 대해서는 다음과 같이 선언한다 
-`
+```
 /*주석 여러줄을 표현 가능
 
 합니다*/
 
 // 주석 한줄만 표현 가능합니다.
 
-`
+```
 
 
 
@@ -135,7 +140,7 @@ fun testfun(){
 
 문자열인 경우에는 다음과 같이 사용합니다
 
-`
+```
 var a = 1
 
 val s1 = "a is $a" // $를 통하여 변수라는것을 표시
@@ -147,6 +152,6 @@ val s2 = "${s1.replace("is","was")}, but now is $a}" // s1의 문자열에서 is
 
                                                     // 함수를 ${}안에 넣으므로서 함수의 결과값을 string으로 변환 가능
 
-`
+```
 
 
