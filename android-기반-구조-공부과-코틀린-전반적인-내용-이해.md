@@ -77,28 +77,31 @@ import java.util.*`
 
 
 
+
 ### 변수 선언 - val, var
 
 read-only이며, 지역 변수인 경우는 **val**이라는 keyword를 이용한다. // c++의 const와 같은 역할을 한다.
 
 다음과 같이 변수를 선언한다.
 
-`val a : Int = 1
+`
+val a : Int = 1
 
 val b = 2 // Int 타입으로 유추한다
 
 val c : Int // 초기화 값이 정해지지 않으면 type을 선언해야한다.
 
 c = 3 // 지연할당 이라고 한다....
-
 `
 
 
 **var**은 재할당이 가능한 keyword이다
 
-`var x = 5 // Int 타입으로 유추된다.
+`
+var x = 5 // Int 타입으로 유추된다.
 
-x+1=x`
+x+1=x
+`
 
 
 
