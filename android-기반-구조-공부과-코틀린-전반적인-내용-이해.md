@@ -1,5 +1,4 @@
 안드로이드 아키텍처 관련 사이트
-
 https://developer.android.com/guide/platform/?hl=ko
 
 
@@ -13,8 +12,9 @@ https://developer.android.com/guide/platform/?hl=ko
 
 # 코틀린
 코틀린 관련 학습 사이트
-
 https://kotlinlang.org/docs/reference/basic-syntax.html
+
+
 
 
 2017년 안드로이드에서 공식으로 채택된 언어이며, 
@@ -27,9 +27,19 @@ java와 100% 호환성을 보여줌
 
 
 
+
+
+
+
 ## 기본 문법
 
 코틀린은 ; 을 사용하지 핞으며, 변수 타입이 뒤에 붙는 형태이다. (지정 할수도 하지 않는것도 가능)
+
+
+
+
+
+
 
 
 ### package 선언
@@ -39,6 +49,10 @@ java와 100% 호환성을 보여줌
 
 `package hello.demo`
 `import java.util.*`
+
+
+
+
 
 
 
@@ -75,6 +89,10 @@ fun main(){
 `fun sum(a:Int, b:Int):Unit { }` 
 
 과 같이 표현한다. Unit은 생략해도 상관 없다.
+
+
+
+
 
 
 
@@ -122,6 +140,10 @@ fun testfun(){
 
 
 
+
+
+
+
 ### Comments
 
 주석에 대해서는 다음과 같이 선언한다 
@@ -133,6 +155,10 @@ fun testfun(){
 // 주석 한줄만 표현 가능합니다.
 
 ```
+
+
+
+
 
 
 
