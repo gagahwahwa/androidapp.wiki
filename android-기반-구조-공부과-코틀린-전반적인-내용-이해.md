@@ -37,9 +37,9 @@ java와 100% 호환성을 보여줌
 소스파일 상단에 선언하면 된다.
 
 
-`package hello.demo
+`package hello.demo`
 
-import java.util.*`
+`import java.util.*`
 
 
 
